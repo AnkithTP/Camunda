@@ -1,5 +1,3 @@
-FROM camunda/camunda-bpm-platform:latest
+FROM camunda/camunda-bpm-platform:run-latest
 
 EXPOSE 8080
-
-ENV JAVA_OPTS="-Djava.security.egd=file:/dev/./urandom"
